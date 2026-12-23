@@ -9913,7 +9913,7 @@ a.a11y-contact-item:hover i {
   position: relative;
   z-index: 1;
   display: block;
-  width: 210px;
+  width: 180px;
   height: auto;
   max-width: 72%;
   margin: 0 auto 18px;
@@ -10089,7 +10089,7 @@ a.a11y-contact-item:hover i {
   }
 
   .vol-popup-logo {
-    width: 150px;
+    width: 128px;
     margin-bottom: 10px;
   }
 
@@ -10120,7 +10120,7 @@ a.a11y-contact-item:hover i {
   }
 
   .vol-popup-logo {
-    width: 170px;
+    width: 144px;
   }
 
   .vol-popup-title {
