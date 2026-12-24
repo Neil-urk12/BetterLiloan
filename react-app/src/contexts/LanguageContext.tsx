@@ -21,7 +21,7 @@ const translations: Record<string, Record<string, string>> = {
     'appointment-create-btn': 'Create Account',
 
     // Hero Section
-    'hero-welcome': 'Welcome to BetterSolano.org',
+    'hero-welcome': 'Welcome to BetterLiloan.org',
     'hero-subtitle':
       'Access government services, information, and resources for the people of Solano, Nueva Vizcaya.',
     'hero-find-service': 'Find a Service',
@@ -441,7 +441,7 @@ const translations: Record<string, Record<string, string>> = {
 
     // Footer
     'footer-tagline':
-      'Empowering the people of Solano with transparent access to the services, programs, and public funds of LGU Solano.',
+      'Empowering the people of Liloan with transparent access to the services, programs, and public funds of LGU Liloan.',
     'footer-quick-links': 'Quick Links',
     'footer-resources': 'Resources',
     'footer-solano-quiz': 'Solano Quiz',
@@ -455,13 +455,12 @@ const translations: Record<string, Record<string, string>> = {
     'footer-foi': 'Freedom of Information',
     'footer-lgu-portal': 'Official LGU Solano Portal',
     'footer-sb': 'Sangguniang Bayan',
-    'footer-lgu-facebook': 'LGU Solano Facebook',
     'footer-blgf': 'BLGF Portal',
     'footer-cmci': 'CMCI DTI Portal',
-    'footer-cost': 'Cost to the People of Solano =',
+    'footer-cost': 'Cost to the People of Liloan =',
     'footer-volunteer': 'Volunteer with us',
     'footer-contribute': 'Contribute code with us',
-    'footer-copyright-text': 'BetterSolano.org',
+    'footer-copyright-text': 'BetterLiloan.org',
     'footer-copyright-disclaimer':
       'All public information sourced from official government portals.',
     'footer-skip-to-main': 'Skip to main content',
@@ -484,7 +483,7 @@ const translations: Record<string, Record<string, string>> = {
     'appointment-create-btn': 'Gumawa ng Account',
 
     // Hero Section
-    'hero-welcome': 'Maligayang Pagdating sa BetterSolano.org',
+    'hero-welcome': 'Maligayang Pagdating sa BetterLiloan.org',
     'hero-subtitle':
       'I-access ang mga serbisyo ng pamahalaan, impormasyon, at mga mapagkukunan para sa mga mamamayan ng Solano, Nueva Vizcaya.',
     'hero-find-service': 'Maghanap ng Serbisyo',
@@ -916,7 +915,7 @@ const translations: Record<string, Record<string, string>> = {
 
     // Footer
     'footer-tagline':
-      'Pagbibigay-kapangyarihan sa mga tao ng Solano na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Solano.',
+      'Pagbibigay-kapangyarihan sa mga tao ng Liloan na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Liloan.',
     'footer-quick-links': 'Mga Mabilisang Link',
     'footer-resources': 'Mga Mapagkukunan',
     'footer-solano-quiz': 'Solano Quiz',
@@ -930,13 +929,12 @@ const translations: Record<string, Record<string, string>> = {
     'footer-foi': 'Kalayaan sa Impormasyon',
     'footer-lgu-portal': 'Opisyal na Portal ng LGU Solano',
     'footer-sb': 'Sangguniang Bayan',
-    'footer-lgu-facebook': 'LGU Solano Facebook',
     'footer-blgf': 'BLGF Portal',
     'footer-cmci': 'CMCI DTI Portal',
-    'footer-cost': 'Gastos sa mga Tao ng Solano =',
+    'footer-cost': 'Gastos sa mga Tao ng Liloan =',
     'footer-volunteer': 'Mag-volunteer sa amin',
     'footer-contribute': 'Mag-ambag ng code sa amin',
-    'footer-copyright-text': 'BetterSolano.org',
+    'footer-copyright-text': 'BetterLiloan.org',
     'footer-copyright-disclaimer':
       'Lahat ng pampublikong impormasyon ay mula sa mga opisyal na portal ng pamahalaan.',
     'footer-skip-to-main': 'Lumaktaw sa pangunahing nilalaman',
@@ -959,7 +957,7 @@ const translations: Record<string, Record<string, string>> = {
     'appointment-create-btn': 'Agaramid ti Account',
 
     // Hero Section
-    'hero-welcome': 'Naragsak nga Isasangbay iti BetterSolano.org',
+    'hero-welcome': 'Naragsak nga Isasangbay iti BetterLiloan.org',
     'hero-subtitle':
       'Aksesen dagiti serbisyo ti gobierno, impormasyon, ken dagiti resources para kadagiti umili ti Solano, Nueva Vizcaya.',
     'hero-find-service': 'Agsapul ti Serbisyo',
@@ -1395,7 +1393,7 @@ const translations: Record<string, Record<string, string>> = {
 
     // Footer
     'footer-tagline':
-      'Panangted ti bileg kadagiti umili ti Solano nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Solano.',
+      'Panangted ti bileg kadagiti umili ti Liloan nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Liloan.',
     'footer-quick-links': 'Dagiti Napartak a Silpo',
     'footer-resources': 'Dagiti Rekurso',
     'footer-solano-quiz': 'Solano Quiz',
@@ -1409,13 +1407,12 @@ const translations: Record<string, Record<string, string>> = {
     'footer-foi': 'Wayawaya ti Impormasion',
     'footer-lgu-portal': 'Opisial a Portal ti LGU Solano',
     'footer-sb': 'Sangguniang Bayan',
-    'footer-lgu-facebook': 'LGU Solano Facebook',
     'footer-blgf': 'BLGF Portal',
     'footer-cmci': 'CMCI DTI Portal',
-    'footer-cost': 'Gastos kadagiti Umili ti Solano =',
+    'footer-cost': 'Gastos kadagiti Umili ti Liloan =',
     'footer-volunteer': 'Ag-volunteer kadakami',
     'footer-contribute': 'Ag-ambag ti code kadakami',
-    'footer-copyright-text': 'BetterSolano.org',
+    'footer-copyright-text': 'BetterLiloan.org',
     'footer-copyright-disclaimer':
       'Amin a pampubliko nga impormasion ket nagtaud kadagiti opisial a portal ti gobierno.',
     'footer-skip-to-main': 'Lumaktaw iti kangrunaan a linaon',

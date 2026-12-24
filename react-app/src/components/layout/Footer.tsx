@@ -30,15 +30,6 @@ export default function Footer() {
             <p className="footer-tagline">{t('footer-tagline')}</p>
             <div className="footer-social-new">
               <a
-                href="https://www.facebook.com/bettersolano.org"
-                className="footer-social-btn"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-              >
-                <i className="bi bi-facebook"></i>
-              </a>
-              <a
                 href="https://www.linkedin.com/company/bettersolano/"
                 className="footer-social-btn"
                 target="_blank"
@@ -120,15 +111,6 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a
-                  href="https://www.facebook.com/OfficialLguSolanoFanpage/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {t('footer-lgu-facebook')}
-                </a>
-              </li>
-              <li>
                 <a href="https://blgf.gov.ph/" target="_blank" rel="noopener noreferrer">
                   {t('footer-blgf')}
                 </a>
@@ -144,15 +126,15 @@ export default function Footer() {
             <div
               className="footer-cost"
               role="status"
-              aria-label="Cost to the People of Solano: Zero Pesos"
+              aria-label="Cost to the People of Liloan: Zero Pesos"
             >
               {t('footer-cost')} <span className="footer-cost-value">₱0</span>
             </div>
-            <a href="mailto:volunteer@bettersolano.org" className="footer-contribute">
+            <a href="mailto:volunteer@betterliloan.org" className="footer-contribute">
               <i className="bi bi-envelope-heart"></i> {t('footer-volunteer')}
             </a>
             <a
-              href="https://github.com/BetterSolano/bettersolano"
+              href="https://github.com/Neil-urk12/BetterLiloan"
               className="footer-contribute"
               target="_blank"
               rel="noopener noreferrer"
