@@ -70,7 +70,7 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
     />
-    <link rel="stylesheet" href="../assets/css/style.css?v=liloan-3" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=liloan-4" />
     <link rel="stylesheet" href="../assets/css/responsive.css" />
     <link rel="stylesheet" href="../assets/css/accessibility.css" />
     <link rel="stylesheet" href="../assets/css/footer.css" />
@@ -275,7 +275,7 @@
 
       .requirements-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
         gap: var(--spacing-sm);
         margin-top: var(--spacing-md);
       }
@@ -303,7 +303,7 @@
 
       @media (max-width: 991px) {
         .assessor-layout {
-          grid-template-columns: 1fr;
+          grid-template-columns: minmax(0, 1fr);
         }
 
         .service-detail-header {
@@ -870,7 +870,7 @@
                     <div
                       style="
                         display: grid;
-                        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                        grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
                         gap: var(--spacing-md);
                         margin-top: var(--spacing-md);
                       "
@@ -1126,7 +1126,7 @@
                     <div
                       style="
                         display: grid;
-                        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                        grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
                         gap: var(--spacing-md);
                       "
                     >
@@ -1327,7 +1327,7 @@
                     <div
                       style="
                         display: grid;
-                        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                        grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
                         gap: var(--spacing-sm);
                         margin-top: var(--spacing-md);
                       "
@@ -1492,7 +1492,7 @@
                     <div
                       style="
                         display: grid;
-                        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                        grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
                         gap: var(--spacing-sm);
                         margin-top: var(--spacing-md);
                       "
@@ -1961,7 +1961,7 @@
 
     <script defer src="../assets/js/translations.js?v=liloan-2"></script>
     <script defer src="../assets/js/info-bar.js?v=liloan-1"></script>
-    <script defer src="../assets/js/main.js"></script>
+    <script defer src="../assets/js/main.js?v=liloan-1"></script>
     <script defer src="../assets/js/version.js?v=liloan-1"></script>
 
     <script>

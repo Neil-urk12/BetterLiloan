@@ -806,7 +806,7 @@
   }
 
   .distribution-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .distribution-chart {
@@ -896,6 +896,12 @@
 /* Chart.js Customizations */
 .chart-wrapper canvas {
   max-height: 100%;
+}
+
+/* A canvas is 300px wide until its chart is drawn, which is too wide for small phones */
+.chart-wrapper canvas,
+.distribution-chart canvas {
+  max-width: 100%;
 }
 
 /* Loading State */
@@ -1204,5 +1210,14 @@
   .cmci-overview-grid,
   .cmci-indicator-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Small phones: the fixed columns above add up to more than the screen */
+@media (max-width: 374px) {
+  .barangay-row {
+    grid-template-columns: 24px minmax(0, 1fr) 32px auto;
+    gap: 8px;
+    padding: 10px 12px;
   }
 }

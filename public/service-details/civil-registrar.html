@@ -67,7 +67,7 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
     />
-    <link rel="stylesheet" href="../assets/css/style.css?v=liloan-3" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=liloan-4" />
     <link rel="stylesheet" href="../assets/css/responsive.css" />
     <link rel="stylesheet" href="../assets/css/accessibility.css" />
     <link rel="stylesheet" href="../assets/css/footer.css" />
@@ -277,7 +277,7 @@
 
       .requirements-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
         gap: var(--spacing-sm);
         margin-top: var(--spacing-md);
       }
@@ -305,7 +305,7 @@
 
       @media (max-width: 991px) {
         .lcr-layout {
-          grid-template-columns: 1fr;
+          grid-template-columns: minmax(0, 1fr);
         }
 
         .service-detail-header {
@@ -416,10 +416,13 @@
         margin: 0;
       }
 
+      .fee-table-wrap {
+        margin-top: var(--spacing-md);
+      }
+
       .fee-table {
         width: 100%;
         border-collapse: collapse;
-        margin-top: var(--spacing-md);
         font-size: 0.875rem;
       }
 
@@ -793,36 +796,38 @@
                     </p>
 
                     <h4 data-i18n="cr-types-of-services">Types of Services</h4>
-                    <table class="fee-table">
-                      <thead>
-                        <tr>
-                          <th data-i18n="cr-service">Service</th>
-                          <th data-i18n="cr-fee">Fee</th>
-                          <th data-i18n="cr-processing-time">Processing Time</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td data-i18n="cr-certified-true-copy-local">
-                            Certified True Copy (Local)
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-copy-issuance-from-psa">Copy Issuance from PSA</td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-authenticationverification">
-                            Authentication/Verification
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                      </tbody>
-                    </table>
+                    <div class="fee-table-wrap">
+                      <table class="fee-table">
+                        <thead>
+                          <tr>
+                            <th data-i18n="cr-service">Service</th>
+                            <th data-i18n="cr-fee">Fee</th>
+                            <th data-i18n="cr-processing-time">Processing Time</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td data-i18n="cr-certified-true-copy-local">
+                              Certified True Copy (Local)
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-copy-issuance-from-psa">Copy Issuance from PSA</td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-authenticationverification">
+                              Authentication/Verification
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
 
                     <h4 data-i18n="cr-requirements">Requirements</h4>
                     <div class="requirements-grid">
@@ -895,36 +900,38 @@
                     </p>
 
                     <h4 data-i18n="cr-types-of-services">Types of Services</h4>
-                    <table class="fee-table">
-                      <thead>
-                        <tr>
-                          <th data-i18n="cr-service">Service</th>
-                          <th data-i18n="cr-fee">Fee</th>
-                          <th data-i18n="cr-processing-time">Processing Time</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td data-i18n="cr-marriage-license-application">
-                            Marriage License Application
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="cr-10-days-posting">10 days (posting)</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-certified-true-copy-local">
-                            Certified True Copy (Local)
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-copy-issuance-from-psa">Copy Issuance from PSA</td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                      </tbody>
-                    </table>
+                    <div class="fee-table-wrap">
+                      <table class="fee-table">
+                        <thead>
+                          <tr>
+                            <th data-i18n="cr-service">Service</th>
+                            <th data-i18n="cr-fee">Fee</th>
+                            <th data-i18n="cr-processing-time">Processing Time</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td data-i18n="cr-marriage-license-application">
+                              Marriage License Application
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="cr-10-days-posting">10 days (posting)</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-certified-true-copy-local">
+                              Certified True Copy (Local)
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-copy-issuance-from-psa">Copy Issuance from PSA</td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
 
                     <h4 data-i18n="cr-marriage-license-requirements">
                       Marriage License Requirements
@@ -1008,36 +1015,38 @@
                     </p>
 
                     <h4 data-i18n="cr-types-of-services">Types of Services</h4>
-                    <table class="fee-table">
-                      <thead>
-                        <tr>
-                          <th data-i18n="cr-service">Service</th>
-                          <th data-i18n="cr-fee">Fee</th>
-                          <th data-i18n="cr-processing-time">Processing Time</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td data-i18n="cr-death-registration-timely">
-                            Death Registration (Timely)
-                          </td>
-                          <td><span class="fee-badge" data-i18n="cr-free">Free</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-certified-true-copy-local">
-                            Certified True Copy (Local)
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-copy-issuance-from-psa">Copy Issuance from PSA</td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                      </tbody>
-                    </table>
+                    <div class="fee-table-wrap">
+                      <table class="fee-table">
+                        <thead>
+                          <tr>
+                            <th data-i18n="cr-service">Service</th>
+                            <th data-i18n="cr-fee">Fee</th>
+                            <th data-i18n="cr-processing-time">Processing Time</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td data-i18n="cr-death-registration-timely">
+                              Death Registration (Timely)
+                            </td>
+                            <td><span class="fee-badge" data-i18n="cr-free">Free</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-certified-true-copy-local">
+                              Certified True Copy (Local)
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-copy-issuance-from-psa">Copy Issuance from PSA</td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
 
                     <h4 data-i18n="cr-requirements-for-registration">
                       Requirements for Registration
@@ -1150,45 +1159,47 @@
                     </p>
 
                     <h4 data-i18n="cr-types-of-corrections">Types of Corrections</h4>
-                    <table class="fee-table">
-                      <thead>
-                        <tr>
-                          <th data-i18n="cr-type">Type</th>
-                          <th data-i18n="cr-filing-fee">Filing Fee</th>
-                          <th data-i18n="cr-processing-time">Processing Time</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td data-i18n="cr-clerical-error-correction-ra-9048">
-                            Clerical Error Correction (RA 9048)
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-change-of-first-name-ra-9048">
-                            Change of First Name (RA 9048)
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-correction-of-daymonth-of-birth-ra-10172">
-                            Correction of Day/Month of Birth (RA 10172)
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-correction-of-sex-ra-10172">
-                            Correction of Sex (RA 10172)
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                      </tbody>
-                    </table>
+                    <div class="fee-table-wrap">
+                      <table class="fee-table">
+                        <thead>
+                          <tr>
+                            <th data-i18n="cr-type">Type</th>
+                            <th data-i18n="cr-filing-fee">Filing Fee</th>
+                            <th data-i18n="cr-processing-time">Processing Time</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td data-i18n="cr-clerical-error-correction-ra-9048">
+                              Clerical Error Correction (RA 9048)
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-change-of-first-name-ra-9048">
+                              Change of First Name (RA 9048)
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-correction-of-daymonth-of-birth-ra-10172">
+                              Correction of Day/Month of Birth (RA 10172)
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-correction-of-sex-ra-10172">
+                              Correction of Sex (RA 10172)
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
 
                     <h4 data-i18n="cr-general-requirements">General Requirements</h4>
                     <div class="requirements-grid">
@@ -1256,20 +1267,22 @@
                     </div>
 
                     <h4 data-i18n="cr-fees">Fees</h4>
-                    <table class="fee-table">
-                      <thead>
-                        <tr>
-                          <th data-i18n="cr-service">Service</th>
-                          <th data-i18n="cr-fee">Fee</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td data-i18n="cr-legitimation-annotation">Legitimation Annotation</td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                        </tr>
-                      </tbody>
-                    </table>
+                    <div class="fee-table-wrap">
+                      <table class="fee-table">
+                        <thead>
+                          <tr>
+                            <th data-i18n="cr-service">Service</th>
+                            <th data-i18n="cr-fee">Fee</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td data-i18n="cr-legitimation-annotation">Legitimation Annotation</td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1297,38 +1310,40 @@
                     <h4 data-i18n="cr-types-of-delayed-registration">
                       Types of Delayed Registration
                     </h4>
-                    <table class="fee-table">
-                      <thead>
-                        <tr>
-                          <th data-i18n="cr-type">Type</th>
-                          <th data-i18n="cr-fee">Fee</th>
-                          <th data-i18n="cr-processing-time">Processing Time</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td data-i18n="cr-delayed-birth-registration">
-                            Delayed Birth Registration
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-delayed-marriage-registration">
-                            Delayed Marriage Registration
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                        <tr>
-                          <td data-i18n="cr-delayed-death-registration">
-                            Delayed Death Registration
-                          </td>
-                          <td><span class="fee-badge">ask the office</span></td>
-                          <td data-i18n="placeholder-coming-soon">Information coming soon</td>
-                        </tr>
-                      </tbody>
-                    </table>
+                    <div class="fee-table-wrap">
+                      <table class="fee-table">
+                        <thead>
+                          <tr>
+                            <th data-i18n="cr-type">Type</th>
+                            <th data-i18n="cr-fee">Fee</th>
+                            <th data-i18n="cr-processing-time">Processing Time</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td data-i18n="cr-delayed-birth-registration">
+                              Delayed Birth Registration
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-delayed-marriage-registration">
+                              Delayed Marriage Registration
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                          <tr>
+                            <td data-i18n="cr-delayed-death-registration">
+                              Delayed Death Registration
+                            </td>
+                            <td><span class="fee-badge">ask the office</span></td>
+                            <td data-i18n="placeholder-coming-soon">Information coming soon</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
 
                     <h4 data-i18n="cr-requirements-for-delayed-birth-registration">
                       Requirements for Delayed Birth Registration
@@ -1623,7 +1638,7 @@
 
     <script defer src="../assets/js/translations.js?v=liloan-2"></script>
     <script defer src="../assets/js/info-bar.js?v=liloan-1"></script>
-    <script defer src="../assets/js/main.js"></script>
+    <script defer src="../assets/js/main.js?v=liloan-1"></script>
     <script defer src="../assets/js/version.js?v=liloan-1"></script>
   </body>
 </html>
