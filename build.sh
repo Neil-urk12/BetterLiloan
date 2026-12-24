@@ -73,6 +73,8 @@ if command -v rsync &>/dev/null; then
         --exclude='build.sh' \
         --exclude='babel.config.json' \
         --exclude='serve.py' \
+        --exclude='wrangler.jsonc' \
+        --exclude='.wrangler' \
         --exclude='scripts' \
         --exclude='docs' \
         --exclude='*.backup' \
