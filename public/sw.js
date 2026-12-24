@@ -3,7 +3,7 @@
  * Enterprise-grade PWA with versioned caching, runtime strategies, and offline resilience.
  */
 
-var CACHE_VERSION = 'v8';
+var CACHE_VERSION = 'v9';
 var STATIC_CACHE = 'betterliloan-static-' + CACHE_VERSION;
 var RUNTIME_CACHE = 'betterliloan-runtime-' + CACHE_VERSION;
 // Clean URL: the host 307-redirects /offline.html, and a redirected response can't answer a navigation.
@@ -14,17 +14,17 @@ var OFFLINE_URL = '/offline';
 var PRECACHE_URLS = [
   '/',
   OFFLINE_URL,
-  '/assets/css/style.css?v=liloan-1',
+  '/assets/css/style.css?v=liloan-2',
   '/assets/css/responsive.css',
   '/assets/css/footer.css',
   '/assets/css/accessibility.css',
   '/assets/js/main.js',
   '/assets/js/translations.js?v=liloan-1',
   '/assets/js/info-bar.js?v=liloan-1',
-  '/assets/images/logo/better-liloan-logo.svg',
-  '/assets/images/logo/better-liloan-logo-white.svg',
-  '/assets/images/logo/favicon.svg?v=liloan-1',
-  '/assets/images/logo/favicon.ico',
+  '/assets/images/logo/better-liloan-logo.svg?v=liloan-2',
+  '/assets/images/logo/better-liloan-logo-white.svg?v=liloan-2',
+  '/assets/images/logo/favicon.svg?v=liloan-2',
+  '/assets/images/logo/favicon.ico?v=liloan-2',
   '/manifest.webmanifest?v=liloan-1',
 ];
 
@@ -242,8 +242,8 @@ self.addEventListener('push', function (event) {
   event.waitUntil(
     self.registration.showNotification(data.title || 'BetterLiloan', {
       body: data.body || '',
-      icon: '/assets/images/logo/favicon.svg?v=liloan-1',
-      badge: '/assets/images/logo/favicon.svg?v=liloan-1',
+      icon: '/assets/images/logo/favicon.svg?v=liloan-2',
+      badge: '/assets/images/logo/favicon.svg?v=liloan-2',
       tag: data.tag || 'betterliloan-notification',
       data: { url: data.url || '/' },
     })
