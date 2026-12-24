@@ -23,8 +23,8 @@ export default function Footer() {
         <div className="footer-main-new">
           <div className="footer-brand">
             <img
-              src="/assets/images/logo/better-solano-logo-white.svg"
-              alt="Better Solano logo"
+              src="/assets/images/logo/better-liloan-logo-white.svg"
+              alt="Better Liloan logo"
               className="footer-logo"
             />
             <p className="footer-tagline">{t('footer-tagline')}</p>
