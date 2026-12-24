@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
 const root = new URL('../public/', import.meta.url);
@@ -98,6 +98,20 @@ test('birth certificate timing is not published without a Liloan source', () => 
     read('service-details/marriage-certificate.html'),
     /10 days, 5 hours and 10 minutes|approximately 5 minutes/i
   );
+});
+
+test('service pages warn that their details are not confirmed, in every offered language', () => {
+  const key = 'service-unverified-notice';
+  // The directory only lists links, and the safety page must not cast doubt on verified hotlines.
+  const exempt = ['services/index.html', 'services/public-safety.html'];
+  for (const dir of ['services', 'service-details']) {
+    for (const name of readdirSync(new URL(`${dir}/`, root)).filter((f) => f.endsWith('.html'))) {
+      const page = `${dir}/${name}`;
+      const count = read(page).split(`data-i18n="${key}"`).length - 1;
+      assert.equal(count, exempt.includes(page) ? 0 : 1, page);
+    }
+  }
+  assert.equal(read('assets/js/translations.js').split(`'${key}':`).length - 1, 3);
 });
 
 test('the service data validator accepts an unknown processing time without accepting a missing field', () => {

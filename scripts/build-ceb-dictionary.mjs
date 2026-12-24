@@ -1,6 +1,6 @@
 // Builds the `ceb` (Cebuano) block of public/assets/js/translations.js.
-// Scope (localize-to-liloan): navigation, header/footer chrome, hotline labels and the standard
-// placeholder. Every other key falls back to English.
+// Scope (localize-to-liloan): navigation, header/footer chrome, hotline labels, the standard
+// placeholder and the service notice. Every other key falls back to English.
 // The strings below are the single source for `ceb`: edit them here (native-speaker review) and re-run.
 // Usage: node scripts/build-ceb-dictionary.mjs
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -43,6 +43,8 @@ const SHARED = {
   'hotline-full-comelec': 'COMELEC Liloan (032) 424 1376',
   'placeholder-coming-soon': 'Ipahibalo ra sa dili madugay',
   'placeholder-visit-lgu': 'Para sa pinakabag-ong detalye, bisitaha ang opisyal nga website sa LGU Liloan',
+  'service-unverified-notice':
+    'Kinatibuk-ang giya lamang ang mga detalye sa serbisyo sa ubos ug wala pa kini makumpirma sa LGU Liloan. Palihog pangutan-a una ang opisina bahin sa mga kinahanglanon, bayranan ug gidugayon sa proseso sa dili pa moadto.',
   'contact-hours': 'Oras sa opisina: ipahibalo ra sa dili madugay',
   'officials-pending-bske': 'Naghulat sa resulta sa BSKE 2026',
   'gov-captain-pending-bske': 'Punong Barangay: i-update human sa BSKE 2026',

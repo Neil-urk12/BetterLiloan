@@ -1442,6 +1442,29 @@ body.mobile-menu-open {
   margin: 0;
 }
 
+/* Notice on service pages whose details are not yet confirmed with the LGU */
+.service-notice {
+  display: flex;
+  gap: 12px;
+  margin-top: var(--spacing-md);
+  padding: 16px 20px;
+  background: #fff8e6;
+  border: 1px solid #f2c91d;
+  border-radius: var(--border-radius);
+}
+
+.service-notice i {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #8a5a00;
+}
+
+.service-notice p {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--color-text);
+}
+
 /* Page Header Search */
 .page-header-search {
   margin-top: var(--spacing-md);
