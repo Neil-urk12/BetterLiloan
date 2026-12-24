@@ -58,7 +58,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="/sitemap-page">{t('footer-sitemap')}</a>
+                <a href="/sitemap/">{t('footer-sitemap')}</a>
               </li>
               <li>
                 <a
