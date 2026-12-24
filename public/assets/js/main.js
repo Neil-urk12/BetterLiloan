@@ -583,4 +583,23 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   initEduAccordion();
+
+  // Wide tables: mark the ones with more columns off-screen, so CSS can fade their right edge
+  const initTableScrollHint = () => {
+    const update = (el) => {
+      const hidden = el.scrollWidth - el.clientWidth - el.scrollLeft;
+      el.classList.toggle('is-scrollable', hidden > 1);
+    };
+    const boxes = document.querySelectorAll('.table-responsive, .fee-table-wrap');
+    if (!boxes.length || !('ResizeObserver' in window)) return;
+
+    // Also fires when a hidden tab or accordion opens
+    const observer = new ResizeObserver((entries) => entries.forEach((e) => update(e.target)));
+    boxes.forEach((el) => {
+      observer.observe(el);
+      el.addEventListener('scroll', () => update(el), { passive: true });
+    });
+  };
+
+  initTableScrollHint();
 });

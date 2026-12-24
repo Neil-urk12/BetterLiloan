@@ -3,7 +3,7 @@
  * Enterprise-grade PWA with versioned caching, runtime strategies, and offline resilience.
  */
 
-var CACHE_VERSION = 'v10';
+var CACHE_VERSION = 'v11';
 var STATIC_CACHE = 'betterliloan-static-' + CACHE_VERSION;
 var RUNTIME_CACHE = 'betterliloan-runtime-' + CACHE_VERSION;
 // Clean URL: the host 307-redirects /offline.html, and a redirected response can't answer a navigation.
@@ -14,11 +14,11 @@ var OFFLINE_URL = '/offline';
 var PRECACHE_URLS = [
   '/',
   OFFLINE_URL,
-  '/assets/css/style.css?v=liloan-3',
+  '/assets/css/style.css?v=liloan-4',
   '/assets/css/responsive.css',
   '/assets/css/footer.css',
   '/assets/css/accessibility.css',
-  '/assets/js/main.js',
+  '/assets/js/main.js?v=liloan-1',
   '/assets/js/translations.js?v=liloan-2',
   '/assets/js/info-bar.js?v=liloan-1',
   '/assets/images/logo/better-liloan-logo.svg?v=liloan-2',

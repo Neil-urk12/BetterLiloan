@@ -1442,6 +1442,20 @@ body.mobile-menu-open {
   margin: 0;
 }
 
+/* Let long words (mostly Filipino) wrap rather than widen their card past the screen */
+.quick-stat-card,
+.legal-article {
+  overflow-wrap: anywhere;
+}
+
+/* Leave those words room, so they rarely have to break */
+@media (max-width: 575px) {
+  .quick-stats .quick-stat-card {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
 /* Notice on service pages whose details are not yet confirmed with the LGU */
 .service-notice {
   display: flex;
@@ -1969,6 +1983,13 @@ body.mobile-menu-open {
 
 .service-item-meta strong {
   color: var(--color-text);
+}
+
+@media (max-width: 575px) {
+  .service-item-meta {
+    flex-wrap: wrap;
+    row-gap: 4px;
+  }
 }
 
 /* Section Title Small */
@@ -3053,32 +3074,23 @@ h6 {
   position: relative;
 }
 
-/* Visual scroll indicator via gradient fade on right edge */
-.table-responsive::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: 30px;
-  background: linear-gradient(to left, rgba(255, 255, 255, 0.9), transparent);
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.2s ease;
+/* Same scroll box without the column widths that .table-responsive enforces, for small tables */
+.fee-table-wrap {
+  overflow-x: auto;
 }
 
-.table-responsive.is-scrollable::after {
-  opacity: 1;
+/* Fade the right edge while more columns are off-screen (class set in main.js) */
+.table-responsive.is-scrollable,
+.fee-table-wrap.is-scrollable {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
 }
 
 /* Mobile card-based layout - viewport < 768px */
 @media (max-width: 767px) {
-  .table-responsive {
+  /* The resolution table becomes cards below, so it never needs to scroll. Every other table does. */
+  .table-responsive:has(> .resolution-table) {
     overflow-x: visible;
-  }
-
-  .table-responsive::after {
-    display: none;
   }
 
   /* Hide table header on mobile */
@@ -3159,6 +3171,19 @@ h6 {
 .table-responsive th:nth-child(2),
 .table-responsive td:nth-child(2) {
   min-width: 300px;
+}
+
+/* Narrower columns on phones, so the next one is partly in view */
+@media (max-width: 767px) {
+  .table-responsive .process-table th:first-child,
+  .table-responsive .process-table td:first-child {
+    min-width: 0;
+  }
+
+  .table-responsive th:nth-child(2),
+  .table-responsive td:nth-child(2) {
+    min-width: 200px;
+  }
 }
 
 /* Resolution Table Specific Styles - Requirements 2.1, 2.2, 2.3, 2.4, 2.5 */
@@ -7175,6 +7200,7 @@ cklist with Icons - Proper Indentation */
 
 .home-search-box .service-search-input {
   flex: 1;
+  min-width: 0;
   padding: 14px 16px;
   border: 2px solid #e5e7eb;
   border-radius: 10px;
@@ -7204,6 +7230,7 @@ cklist with Icons - Proper Indentation */
 }
 
 .search-submit-btn {
+  flex-shrink: 0;
   width: 48px;
   height: 48px;
   background: linear-gradient(135deg, var(--color-primary) 0%, #0044cc 100%);
@@ -8412,6 +8439,13 @@ a.a11y-contact-item:hover i {
 
   .time-label {
     font-size: 0.5625rem;
+  }
+}
+
+/* Small phones: drop the decorative icons so the strip fits on one line */
+@media (max-width: 374px) {
+  .info-bar-item i {
+    display: none;
   }
 }
 
