@@ -18,8 +18,6 @@ const EXCLUDED = new Set([
   'build.sh',
   'babel.config.json',
   'serve.py',
-  'wrangler.jsonc',
-  '.wrangler',
   'scripts',
   'docs',
   '.lighthouserc.json',
