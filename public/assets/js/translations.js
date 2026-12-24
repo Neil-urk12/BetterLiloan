@@ -32,6 +32,8 @@ const translations = {
     // Standard placeholder for content with no verified Liloan source
     'placeholder-coming-soon': 'Information coming soon',
     'placeholder-visit-lgu': 'For the latest details, visit the official LGU Liloan website',
+    'service-unverified-notice':
+      "The service details below are a general guide and haven't been confirmed with LGU Liloan yet. Please check the requirements, fees and processing time with the office before you go.",
 
     // Liloan officials, barangays and history (localize-to-liloan)
     'officials-sb-term': '14th Sangguniang Bayan, 2025–2028',
@@ -5787,6 +5789,8 @@ const translations = {
     // Standard placeholder
     'placeholder-coming-soon': 'Malapit nang ilabas ang impormasyon',
     'placeholder-visit-lgu': 'Para sa pinakabagong detalye, bisitahin ang opisyal na website ng LGU Liloan',
+    'service-unverified-notice':
+      'Pangkalahatang gabay lamang ang mga detalye ng serbisyo sa ibaba at hindi pa ito nakukumpirma sa LGU Liloan. Pakitiyak muna sa tanggapan ang mga kinakailangan, bayarin at tagal ng proseso bago pumunta.',
 
     // Liloan officials, barangays and history
     'officials-sb-term': 'Ika-14 na Sangguniang Bayan, 2025–2028',
@@ -12800,6 +12804,7 @@ const translations = {
     'safety-tax-payments': 'Pagbayad sa Buhis',
     'safety-terms-of-use': 'Mga Termino sa Paggamit',
     'safety-volunteer-with-us': 'Pagboluntaryo uban kanamo',
+    'service-unverified-notice': 'Kinatibuk-ang giya lamang ang mga detalye sa serbisyo sa ubos ug wala pa kini makumpirma sa LGU Liloan. Palihog pangutan-a una ang opisina bahin sa mga kinahanglanon, bayranan ug gidugayon sa proseso sa dili pa moadto.',
     'sitemap-accessibility': 'Accessibility',
     'sitemap-agriculture': 'Agrikultura',
     'sitemap-blgf-portal': 'BLGF Portal',
