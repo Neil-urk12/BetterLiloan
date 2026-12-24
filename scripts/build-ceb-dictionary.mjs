@@ -46,8 +46,8 @@ const SHARED = {
   'service-unverified-notice':
     'Kinatibuk-ang giya lamang ang mga detalye sa serbisyo sa ubos ug wala pa kini makumpirma sa LGU Liloan. Palihog pangutan-a una ang opisina bahin sa mga kinahanglanon, bayranan ug gidugayon sa proseso sa dili pa moadto.',
   'contact-hours': 'Oras sa opisina: ipahibalo ra sa dili madugay',
-  'officials-pending-bske': 'Naghulat sa resulta sa BSKE 2026',
-  'gov-captain-pending-bske': 'Punong Barangay: i-update human sa BSKE 2026',
+  'gov-captain-unconfirmed': 'Punong Barangay: kumpirmahon pa ang ngalan',
+  'gov-barangay-term-note': 'Gibalhin sa Nobyembre 2028 ang eleksyon sa barangay ug SK nga gitakda unta niadtong Nobyembre 2, 2026, sumala sa Republic Act No. 12326. Magpabilin sa katungdanan ang kasamtangang mga opisyal hangtod mapili ug makuwalipika ang mopuli kanila.',
 };
 
 // Page-prefixed header/footer keys (e.g. `err404-quick-links`), matched by the part after the prefix.
